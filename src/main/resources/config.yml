@@ -1,0 +1,64 @@
+# =====================================================================
+# AlexAFK - Main Configuration
+# =====================================================================
+settings:
+  debug: false
+  log-reward-actions: true
+
+# Every arena has its own region and its own reward timers.
+# Reward keys accept custom time labels like:
+# 10 minutes, 1 hour, 30 seconds, 2h, 90m, 1 hour 30 minutes
+#
+# Reward format:
+# 10 minutes:
+#   log-name: "legendary key"
+#   commands:
+#     - "console - crate key give %player% legendary 1"
+#     - "message - &aYou received your 10 minute reward."
+#
+# Legacy format is also supported:
+# - "console - some command here"
+# - "message - &aSome clean chat message"
+#
+# Supported placeholders:
+# %player% %uuid% %world% %arena% %arena_display%
+# %afk_seconds% %afk_minutes% %interval_seconds% %interval_label%
+#
+# Action bar placeholders (lang.yml -> messages.actionbar-timer):
+# %afk_time% %afk_time_hms% %reward_time_left%
+# %next_reward_time% %next_reward_seconds% %next_reward_label%
+arenas:
+  main:
+    enabled: true
+    display-name: '&aMain AFK Arena'
+    world: world
+    pos1: 0,64,0
+    pos2: 10,80,10
+    rewards:
+      10 minutes:
+        log-name: $500
+        commands:
+        - console - eco give %player% 500
+        - message - &aYou received your 10-minute AFK reward!
+      1 hour:
+        log-name: rare crate key
+        commands:
+        - console - crate key give %player% rare 1
+        - message - &eYou received your 1-hour AFK reward!
+      3 hours:
+        log-name: legendary crate key
+        commands:
+        - console - crate key give %player% legendary 1
+        - message - &6You received your 3-hour AFK reward!
+  example:
+    enabled: false
+    display-name: '&eExample AFK Arena'
+    world: world
+    pos1: 20,64,20
+    pos2: 30,80,30
+    rewards:
+      15 minutes:
+        log-name: diamond
+        commands:
+        - console - give %player% diamond 1
+        - message - &bYou received a diamond for staying 15 minutes in %arena_display%!

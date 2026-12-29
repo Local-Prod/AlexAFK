@@ -1,0 +1,14 @@
+name: AlexAFK
+main: com.alexxxander.alexafk.AlexAfkPlugin
+version: 1.2.0
+api-version: "1.21"
+author: Alexxx_ander
+commands:
+  alexafk:
+    description: Main command for AlexAFK
+    usage: /alexafk reload | /alexafk outline <arena>
+    aliases: [aafk]
+permissions:
+  alexafk.admin:
+    description: Allows reloading AlexAFK and previewing arena outlines
+    default: op
