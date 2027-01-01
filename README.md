@@ -23,6 +23,22 @@
 
 ---
 
+## 📸 Preview
+
+<p align="center">
+  <img src="assets/screenshots/arena_outline.png" alt="AFK Arena Particle Outline" width="760" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/entry_title.png" alt="AFK Arena Entry Title" width="640" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/actionbar_timer.png" alt="Actionbar Countdown" width="420" />
+  <br />
+  <img src="assets/screenshots/reward_chat.png" alt="AFK Reward Chat" width="560" />
+</p>
+
+---
+
 ## 📜 Commands & Permissions
 
 | Command | Description | Permission |
